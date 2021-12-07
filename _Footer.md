@@ -1,1 +1,1 @@
-Basic Idea - DCF Model 
+Gathering  Intel 
