@@ -1,7 +1,8 @@
 Documentation of Fintech Porject 
 
 
-Gathering  Intel to evaluate Idea - 27.10.2021 for Fintech Project - Q.Li, D.Correa.
+Gathering  Intel to evaluate Idea - 27.10.2021 for Fintech Project 
+
 
 - Week 1 - 2 : two business ideas proposed :: 14.10.2021
 
